@@ -1,0 +1,20 @@
+
+let
+    Source = Csv.Document(File.Contents("weather_daily.csv"),[Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders,{
+        {"date", type date},
+        {"city", type text},
+        {"country", type text},
+        {"lat", type number},
+        {"lon", type number},
+        {"temp_c", type number},
+        {"temp_min_c", type number},
+        {"temp_max_c", type number},
+        {"humidity", Int64.Type},
+        {"wind_m_s", type number},
+        {"weather_main", type text},
+        {"weather_desc", type text}
+    })
+in
+    ChangedTypes

@@ -1,0 +1,31 @@
+date,city,country,lat,lon,temp_c,humidity,wind_m_s,weather_main,weather_desc
+2024-01-01,São Paulo,BR,-23.5505,-46.6333,20.3,53,3.3,Clear,light rain
+2024-01-01,Rio de Janeiro,BR,-22.9068,-43.1729,19.3,53,6.4,Mist,mist
+2024-01-01,Belo Horizonte,BR,-19.9167,-43.9345,17.8,59,6.9,Clear,light rain
+2024-01-02,São Paulo,BR,-23.5505,-46.6333,23.5,66,6.0,Rain,mist
+2024-01-02,Rio de Janeiro,BR,-22.9068,-43.1729,22.4,74,7.9,Clear,few clouds
+2024-01-02,Belo Horizonte,BR,-19.9167,-43.9345,23.7,60,3.8,Rain,light rain
+2024-01-03,São Paulo,BR,-23.5505,-46.6333,26.5,61,3.4,Clouds,clear sky
+2024-01-03,Rio de Janeiro,BR,-22.9068,-43.1729,27.0,55,5.5,Clear,light rain
+2024-01-03,Belo Horizonte,BR,-19.9167,-43.9345,27.4,57,5.9,Clear,light rain
+2024-01-04,São Paulo,BR,-23.5505,-46.6333,28.1,68,6.2,Clear,light rain
+2024-01-04,Rio de Janeiro,BR,-22.9068,-43.1729,28.7,57,6.6,Clouds,light rain
+2024-01-04,Belo Horizonte,BR,-19.9167,-43.9345,28.4,70,6.6,Rain,few clouds
+2024-01-05,São Paulo,BR,-23.5505,-46.6333,29.6,74,6.5,Mist,few clouds
+2024-01-05,Rio de Janeiro,BR,-22.9068,-43.1729,29.7,47,7.0,Mist,mist
+2024-01-05,Belo Horizonte,BR,-19.9167,-43.9345,30.8,60,7.9,Rain,light rain
+2024-01-06,São Paulo,BR,-23.5505,-46.6333,29.2,53,3.7,Clouds,few clouds
+2024-01-06,Rio de Janeiro,BR,-22.9068,-43.1729,29.8,69,5.0,Clouds,clear sky
+2024-01-06,Belo Horizonte,BR,-19.9167,-43.9345,29.5,59,3.1,Clear,few clouds
+2024-01-07,São Paulo,BR,-23.5505,-46.6333,29.0,59,4.0,Mist,few clouds
+2024-01-07,Rio de Janeiro,BR,-22.9068,-43.1729,31.3,54,7.3,Clear,light rain
+2024-01-07,Belo Horizonte,BR,-19.9167,-43.9345,30.3,68,7.4,Mist,light rain
+2024-01-08,São Paulo,BR,-23.5505,-46.6333,27.5,52,3.8,Clouds,clear sky
+2024-01-08,Rio de Janeiro,BR,-22.9068,-43.1729,25.1,46,4.2,Clouds,few clouds
+2024-01-08,Belo Horizonte,BR,-19.9167,-43.9345,24.7,60,4.5,Clouds,few clouds
+2024-01-09,São Paulo,BR,-23.5505,-46.6333,24.8,49,6.4,Clear,light rain
+2024-01-09,Rio de Janeiro,BR,-22.9068,-43.1729,23.7,70,4.0,Mist,clear sky
+2024-01-09,Belo Horizonte,BR,-19.9167,-43.9345,24.0,73,3.9,Clouds,mist
+2024-01-10,São Paulo,BR,-23.5505,-46.6333,19.8,49,7.6,Mist,light rain
+2024-01-10,Rio de Janeiro,BR,-22.9068,-43.1729,24.1,68,7.1,Clear,mist
+2024-01-10,Belo Horizonte,BR,-19.9167,-43.9345,20.1,65,7.8,Mist,clear sky
