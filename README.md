@@ -1,0 +1,1 @@
+# Analise-do-clima-automa-o.-
